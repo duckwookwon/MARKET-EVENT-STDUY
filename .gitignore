@@ -1,0 +1,20 @@
+# env
+venv/
+
+# python
+__pycache__/
+*.pyc
+
+# data artifacts (reproducible)
+data_raw/
+data_processed/
+database/
+
+# output: ignore everything except figures png
+output/*
+!output/figures/
+!output/figures/*.png
+
+# OS
+.DS_Store
+Thumbs.db
